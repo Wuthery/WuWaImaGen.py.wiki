@@ -1,2 +1,3 @@
 * [Gacha Help](https://github.com/Wuthery/WuWaImaGen.py/wiki/Gacha)
-* Example
+* Example Code
+* Example Generation
