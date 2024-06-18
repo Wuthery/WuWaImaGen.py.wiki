@@ -32,4 +32,18 @@
 * `generator` - Generate a card or not | Type: `bool` | Default: `False`
 
 
+## Method ``get_business_card()``:
+> Method to create a player's business card
+* [Example](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/ExampleBusinessCard.py)
+* [Card](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/Generation/ExampleBusinessCard.png)
 
+### Argument:
+* `resonator` - Resonator (character) IDs as a list | Type: `list` | Default: `[]`
+* `uid` - User ID in game | Type: `int` or `str` | Default: None
+* `resonator_art` - Dictionary where the key is the ID of the resonators and the value is a link to the image. Sets custom images | Type: `dict` | Default: `None`
+* `nickname` - User Name | Type: `str` | Default: `"User Name"`
+* `play_style` - Player's playing style | Type: `str` | Dafault: `random.choice(_PLAY_STYLE)`
+* `level` - User Level | Type: `int` | Default: `1`
+* `screenshot` - Link to additional image in the `Best Screenshot` window | Type: `str` | Default: `None`
+* `signature` - Player signature | Type: `str` | Default: `None`
+* `config` - A dictionary containing the above arguments, you can only pass it | Type: `dict` | Default: `{}`
