@@ -1,6 +1,7 @@
 ## Navigation:
 
 * [Gacha Help](https://github.com/Wuthery/WuWaImaGen.py/wiki/Gacha)
+* [Material Help](https://github.com/Wuthery/WuWaImaGen.py/wiki/Material)
 * [Example Code](https://github.com/Wuthery/WuWaImaGen.py/tree/main/Example)
 * [Example Generation](https://github.com/Wuthery/WuWaImaGen.py/tree/main/Example/Generation)
 
@@ -47,3 +48,14 @@
 * `screenshot` - Link to additional image in the `Best Screenshot` window | Type: `str` | Default: `None`
 * `signature` - Player signature | Type: `str` | Default: `None`
 * `config` - A dictionary containing the above arguments, you can only pass it | Type: `dict` | Default: `{}`
+
+
+## Method ``get_material()``:
+> Method for creating weapon and character elevation material cards
+* [Example](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/ExampleMatterial.py)
+* [Card Weapon](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/Generation/ExampleMaterialWeapon.png)
+* [Card Character](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/Generation/ExampleMaterialCharacter.png)
+
+### Argument:
+* `config` - Calculator settings | Type: [MaterialCharacter](https://github.com/Wuthery/WuWaImaGen.py/wiki/Material#materialcharacter) or [MaterialWeapon](https://github.com/Wuthery/WuWaImaGen.py/wiki/Material#materialweapon)
+* `card` - Generate a card or not | Type: `bool` | Default: `False`
