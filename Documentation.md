@@ -12,6 +12,7 @@
 
 ### Argument:
 * `assets` - Save generation assets to the device. | Type: `bool` | Default: `False`
+* `lang` - Set the language in which you want to receive information | Type: `str` | Default: `en`
 
 
 ## Method ``get_gacha_info()``:
@@ -59,3 +60,15 @@
 ### Argument:
 * `config` - Calculator settings | Type: [MaterialCharacter](https://github.com/Wuthery/WuWaImaGen.py/wiki/Material#materialcharacter) or [MaterialWeapon](https://github.com/Wuthery/WuWaImaGen.py/wiki/Material#materialweapon)
 * `card` - Generate a card or not | Type: `bool` | Default: `False`
+
+## Method ``get_wiki()``:
+> Method for creating weapon and character information cards
+* [Example](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/ExampleWiki.py)
+* [Card Weapon](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/Generation/ExampleWikiWeapon.png)
+* [Card Character](https://github.com/Wuthery/WuWaImaGen.py/blob/main/Example/Generation/ExampleWikiCharacter.png)
+
+### Argument:
+* `id` - Character and Weapon ID
+
+## SUPPOR LANG: 
+`de`, `en`, `es`, `fr`, `id`, `ja`, `ko`, `pt`, `th`, `zh-Hans`
